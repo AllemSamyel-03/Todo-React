@@ -1,0 +1,64 @@
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: center;
+  min-height: 58px;
+  padding: 12px 14px;
+  border: 1px solid #d9e4ea;
+  border-left: 5px solid #e7a45e;
+  border-radius: 8px;
+  background-color: #fbfdfe;
+}
+
+.todo-check-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.todo-checkbox {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  accent-color: #277487;
+}
+
+.todo-title {
+  overflow-wrap: anywhere;
+  color: #172033;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.completed-title {
+  color: #7a8898;
+  text-decoration: line-through;
+}
+
+.delete-button {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #e1c4bf;
+  border-radius: 6px;
+  color: #a3482f;
+  background-color: #ffffff;
+  font-weight: 700;
+}
+
+.delete-button:hover {
+  background-color: #fff6f2;
+}
+
+@media screen and (max-width: 520px) {
+  .todo-item {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .delete-button {
+    align-self: flex-start;
+  }
+}

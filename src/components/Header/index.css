@@ -1,0 +1,32 @@
+.header-container {
+  margin-bottom: 22px;
+}
+
+.app-label {
+  margin: 0 0 8px;
+  color: #277487;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.app-heading {
+  margin: 0;
+  color: #172033;
+  font-size: 38px;
+  line-height: 1.15;
+}
+
+.app-description {
+  max-width: 620px;
+  margin: 12px 0 0;
+  color: #607083;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+@media screen and (max-width: 600px) {
+  .app-heading {
+    font-size: 30px;
+  }
+}

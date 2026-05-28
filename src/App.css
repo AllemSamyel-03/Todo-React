@@ -1,0 +1,45 @@
+.app-bg-container {
+  min-height: 100vh;
+  padding: 32px 16px;
+  background:
+    linear-gradient(135deg, rgba(35, 132, 153, 0.14), transparent 36%),
+    linear-gradient(225deg, rgba(244, 151, 79, 0.18), transparent 42%), #eef4f8;
+}
+
+.todo-app-container {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  padding: 28px;
+  border: 1px solid #d9e4ea;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 20px 45px rgba(23, 32, 51, 0.12);
+}
+
+.todos-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0;
+  margin: 22px 0 0;
+  list-style-type: none;
+}
+
+@media screen and (max-width: 600px) {
+  .app-bg-container {
+    padding: 18px 10px;
+  }
+
+  .todo-app-container {
+    padding: 18px;
+  }
+}
+
+.tabs-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  margin: 22px 0 0;
+  list-style-type: none;
+}

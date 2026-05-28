@@ -1,0 +1,15 @@
+.empty-view-container {
+  margin-top: 22px;
+  padding: 28px 16px;
+  border: 1px dashed #b9c8d2;
+  border-radius: 8px;
+  background-color: #fbfdfe;
+  text-align: center;
+}
+
+.empty-view-text {
+  margin: 0;
+  color: #607083;
+  font-size: 16px;
+  font-weight: 700;
+}
